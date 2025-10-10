@@ -24,7 +24,7 @@ If you use the code in this repo for your work, please cite the following bib en
 Our project references the codes in the following repos. Thanks for thier works and sharing.
 
 - [TransFG](https://github.com/TACJu/TransFG)
-- [TransFG](https://github.com/Markin-Wang/FFVT)
+- [FFVT](https://github.com/Markin-Wang/FFVT)
 
 
 
