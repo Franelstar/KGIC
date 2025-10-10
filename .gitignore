@@ -1,0 +1,45 @@
+# --- Fichiers Python compilés ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environnements virtuels ---
+venv/
+env/
+.venv/
+ENV/
+.env
+
+# --- Fichiers temporaires et logs ---
+*.log
+*.tmp
+*.bak
+
+# --- Fichiers de configuration sensibles ---
+*.env
+*.ini
+*.cfg
+
+# --- Notebooks temporaires ---
+.ipynb_checkpoints/
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Tests / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Others
+checkpoint/
+Embedding/TransE/data/*
+Embedding/SDNE/data/*
+logs/
+output/
+apex/
+venv_KGIC/
